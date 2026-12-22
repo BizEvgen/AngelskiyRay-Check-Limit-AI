@@ -4,7 +4,7 @@
 
 **[Скачать для Windows x64](https://github.com/BizEvgen/AngelskiyRay-Check-Limit-AI/releases/latest)** · [История версий](https://github.com/BizEvgen/AngelskiyRay-Check-Limit-AI/releases)
 
-## Текущая версия · [0.4.30](https://github.com/BizEvgen/AngelskiyRay-Check-Limit-AI/releases/tag/v0.4.30)
+## Текущая версия · [0.4.31](https://github.com/BizEvgen/AngelskiyRay-Check-Limit-AI/releases/tag/v0.4.31)
 
 «Доступно по таймеру» означает, что время сброса прошло. Точный остаток можно узнать только после ответа сервиса. Если хотя бы один лимит ещё исчерпан, аккаунт остаётся в разделе «Исчерпано».
 
